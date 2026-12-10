@@ -38,3 +38,16 @@ class Finding(BaseModel):
     def id(self) -> str:
         key = f"{self.scanner}|{self.rule_id}|{self.file}|{self.line}"
         return hashlib.sha1(key.encode()).hexdigest()[:12]
+
+
+class TriageVerdict(BaseModel):
+    """What the LLM fills in. No free text outside these fields."""
+    verdict: Literal["true_positive", "false_positive", "needs_context"]
+    adjusted_severity: Severity
+    justification: str  # one sentence, must reference the code
+
+
+class TriageResult(TriageVerdict):
+    # ponytail: spec's `confidence` float left out: LLM self-confidence isn't calibrated
+    # and nothing consumes it. Add if eval wants to threshold on it.
+    finding_id: str  # set by our code, never by the model

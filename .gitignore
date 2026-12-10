@@ -5,4 +5,9 @@ __pycache__/
 .ruff_cache/
 .semgrep-rules/
 eval/traces/
-SPEC.md
+
+# Personal notes (SPEC.md, handoff.md, anything else) never get pushed.
+# Only these markdown files are part of the project:
+*.md
+!README.md
+!src/prompts/*.md
