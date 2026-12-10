@@ -4,6 +4,23 @@ An automatic security check for code changes. It finds risky code and uses AI to
 
 The first half of this page is for anyone. The second half, [For developers](#for-developers), has the setup and technical details.
 
+## Results
+
+Tested on **365 scanner warnings from 36 real pull requests**:
+
+| | |
+|---|---|
+| Warnings a person no longer has to read | **62%** |
+| Real security problems still shown to a person | **94%** (119 of 126) |
+| Real problems the AI wrongly dismissed | **7** |
+| When the AI says "real problem", how often that's right | 86% |
+| For comparison, scanners alone: share of warnings that are real | 35% |
+| Time per warning | about 2 seconds |
+
+In plain words: out of every 100 warnings the scanners produce, only about 35 matter. The AI sets aside about 62, almost all of them harmless, and keeps nearly all the real ones. It isn't perfect. One of its 7 misses was a command like `os.system(f"echo '{user_input}'")`, which it judged safe because the input sits inside quotes. It isn't safe: typing a `'` breaks out of the quotes.
+
+The pull requests come from training apps built to contain vulnerabilities (OWASP PyGoat, DVPWA, Vulpy, Vulnerable-Flask-App) and from well-maintained open-source projects (certbot, httpx, httpie, pre-commit, Flask, mitmproxy). Every warning was labelled "real" or "false alarm" by Claude (Anthropic), a different AI model from the one being tested, GPT-5.4-mini. 23 warnings where the right answer wasn't clear from the code were left out. Before any prompt tuning, the pull requests were split into a development set (262 warnings) and a held-out test set (103 warnings). On the held-out set alone, the AI kept 90% of real problems and removed 62% of the warnings. The full data, labels and every AI answer are in [`eval/`](eval/).
+
 ## The short version
 
 Software teams don't change code directly. Someone proposes a change, called a **pull request**, and a teammate reviews it before it goes in. Security mistakes slip through this review all the time, because they are easy to miss when you're reading hundreds of lines.
@@ -63,11 +80,10 @@ If the AI breaks or refuses to answer, the warning is shown to a human instead o
 | Download a pull request's changed files | Done |
 | Run four security scanners on them | Done |
 | AI that sorts real problems from false alarms | Done (first version) |
-| Measure how accurate the AI is, against answers checked by hand | Next |
+| Measure how accurate the AI is | Done, see [Results](#results) |
+| Improve the AI's instructions and measure again | Next |
 | Run automatically whenever a pull request is opened | Planned |
 | Human approval before anything is posted | Planned |
-
-The goal is a measured result, not a demo: something like *"the AI removed 60% of the noise and still caught 95% of the real problems"*, tested on 25 to 40 real pull requests where I checked every warning by hand. Those numbers will go at the top of this page once they exist.
 
 ## Words used on this page
 
@@ -120,6 +136,22 @@ RUN_LIVE=1 python -m pytest -k live           # prompt-injection test, makes one
 
 The scanner tests run the real tools against a file with a planted SQL injection, `shell=True` call and AWS key. The triage tests use a fake client to check that code never ends up in the system prompt, that a planted `</untrusted_code>` tag can't break out of the data block, that failures fall back to `needs_context`, and that every call is traced.
 
+### Measuring accuracy
+
+```sh
+python -m eval.collect                   # scan the PRs in eval/prs.txt, freeze findings to eval/findings.jsonl
+python -m eval.label                     # interactive labelling: y real / n false alarm / ? unsure
+python -m eval.run_eval                  # run the AI on the dev split and score it against the labels
+python -m eval.run_eval --split test     # held-out split, only for final numbers
+python -m eval.run_eval --rescore DIR    # re-score a saved run after labels change, no new AI calls
+```
+
+The labels in `eval/labels.jsonl` were written by Claude before the evaluated model was run, so they couldn't be influenced by its answers. Each row records its `labeller` and a short note with the reason. Findings where the code shown wasn't enough to decide are labelled `unsure` and left out of every score. `eval.label` also has a `--review RUN_DIR` mode that shows a run's disagreements plus a random sample of agreements, without revealing either answer, for anyone who wants to re-check the labels.
+
+Findings are frozen with their code snippets, so the dataset doesn't move when the upstream PRs change. PRs are split 60/40 into dev and test by a hash of the PR name, so findings from one PR never end up on both sides. Prompts are tuned against dev only; test is kept for the number that goes in this README, otherwise the score would just measure how well the prompt was fitted to the data. Each PR contributes at most 20 findings, so one large PR can't dominate.
+
+Metrics: noise reduction (share of findings the AI sets aside), recall (share of real problems that still reach a human, counting "can't tell" as reaching a human), false negatives (real problems hidden, listed by name), false alarms removed, precision of "real" verdicts, the scanners' own precision as a baseline, the "can't tell" rate, and tokens and seconds per finding. Each run is saved under `eval/results/` with its summary, every verdict and the raw AI traces.
+
 ### Docker
 
 ```sh
@@ -163,6 +195,5 @@ tests/
 
 ### Roadmap
 
-1. Hand-labelled dataset of 25 to 40 PRs and a scoring script (precision, recall, noise reduction, false negatives, `needs_context` rate, cost per PR).
-2. A second prompt version scored the same way.
-3. A FastAPI webhook service built on LangGraph, with a human-approval interrupt and Postgres checkpointing, that posts the review comment only after approval.
+1. A second prompt version (`triage_v2`), tuned on the dev split only against the misses listed in the v1 run, then scored once on the test split.
+2. A FastAPI webhook service built on LangGraph, with a human-approval interrupt and Postgres checkpointing, that posts the review comment only after approval.

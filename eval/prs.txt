@@ -1,0 +1,43 @@
+// Pull requests in the evaluation set. One per line: owner/repo#number  // note
+// Then run: python -m eval.collect
+
+// Intentionally vulnerable training apps: where most real problems come from
+adeyosemanputra/pygoat#521   // auth refactor
+adeyosemanputra/pygoat#590   // yaml lab
+adeyosemanputra/pygoat#546   // login + home page cleanup
+adeyosemanputra/pygoat#586   // security remediation
+adeyosemanputra/pygoat#569   // CI/CD changes
+adeyosemanputra/pygoat#597   // lab image rebuilds
+adeyosemanputra/pygoat#537   // "security test PR"
+adeyosemanputra/pygoat#566   // path traversal lab
+adeyosemanputra/pygoat#523   // feature
+adeyosemanputra/pygoat#556   // command injection fix
+adeyosemanputra/pygoat#532   // test PR
+adeyosemanputra/pygoat#486   // replaces hardcoded Flask secret_key
+we45/Vulnerable-Flask-App#79 // bot security fixes
+we45/Vulnerable-Flask-App#74 // bot fixes across 4 files
+we45/Vulnerable-Flask-App#14 // gitleaks test, secrets
+anxolerd/dvpwa#66            // test changes
+anxolerd/dvpwa#67            // LLM-guided remediation
+anxolerd/dvpwa#40            // webhook testing
+anxolerd/dvpwa#14            // demo
+anxolerd/dvpwa#10            // develop merge
+fportantier/vulpy#36         // code review assistant test
+fportantier/vulpy#33         // patch
+fportantier/vulpy#31         // agent changes
+fportantier/vulpy#32         // "add more bad code"
+fportantier/vulpy#30         // changes
+fportantier/vulpy#27         // db.py update
+
+// Normal, well-maintained projects: realistic false alarms
+pre-commit/pre-commit#3754   // pre-commit gc --keep
+pre-commit/pre-commit#3743   // node hooks with build scripts
+certbot/certbot#10842        // ECDSA default
+certbot/certbot#10826        // ARI renewal time
+certbot/certbot#10820        // webroot dirs without following symlinks
+mitmproxy/mitmproxy#8616     // websocket filter handling
+pallets/flask#6089           // low-quality PR that was closed
+pallets/flask#6101           // monkeypatch / werkzeug deprecation
+encode/httpx#3911            // DigestAuth challenge scoping
+encode/httpx#3670            // FileStream API
+httpie/cli#1943              // credentials in URL

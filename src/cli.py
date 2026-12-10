@@ -15,6 +15,24 @@ from src.graph.nodes.ingest import fetch_pr, materialize
 from src.graph.nodes.scanners import on_changed_lines, run_scanner, with_snippets
 
 
+def scan(repo: str, number: int, token: str | None, all_lines: bool = False):
+    """Fetch + scan one PR. Returns (ctx, findings on changed lines with snippets)."""
+    ctx = fetch_pr(repo, number, token)
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        files = materialize(ctx, root, token)
+        py = [f for f in files if f.endswith(".py")]
+        # ponytail: inline file->scanner mapping; becomes the tested planner in phase 4
+        raw = []
+        for name, targets in (("ruff", py), ("bandit", py), ("semgrep", py), ("detect-secrets", files)):
+            raw += run_scanner(name, root, targets)
+        kept = raw if all_lines else on_changed_lines(raw, ctx.files)
+        kept = with_snippets(kept, root)
+    print(f"{ctx.repo}#{ctx.number} @ {ctx.head_sha[:10]}: {len(files)} files, "
+          f"{len(raw)} raw findings, {len(kept)} on changed lines", file=sys.stderr)
+    return ctx, kept
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("repo", help="owner/name")
@@ -24,22 +42,7 @@ def main() -> None:
     args = ap.parse_args()
     load_dotenv()
 
-    token = os.environ.get("GITHUB_TOKEN") or None
-    ctx = fetch_pr(args.repo, args.number, token)
-
-    with tempfile.TemporaryDirectory() as tmp:
-        root = Path(tmp)
-        files = materialize(ctx, root, token)
-        py = [f for f in files if f.endswith(".py")]
-        # ponytail: inline file->scanner mapping; becomes the tested planner in phase 4
-        raw = []
-        for name, targets in (("ruff", py), ("bandit", py), ("semgrep", py), ("detect-secrets", files)):
-            raw += run_scanner(name, root, targets)
-        kept = raw if args.all_lines else on_changed_lines(raw, ctx.files)
-        kept = with_snippets(kept, root)
-
-    print(f"{ctx.repo}#{ctx.number} @ {ctx.head_sha[:10]}: {len(files)} files, "
-          f"{len(raw)} raw findings, {len(kept)} on changed lines", file=sys.stderr)
+    _, kept = scan(args.repo, args.number, os.environ.get("GITHUB_TOKEN") or None, args.all_lines)
 
     out = [f.model_dump() for f in kept]
     if args.triage:

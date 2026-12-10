@@ -1,0 +1,46 @@
+{
+  "findings": 365,
+  "labelled_real": 126,
+  "labelled_false_alarm": 239,
+  "noise_reduction_pct": 61.9,
+  "recall_pct": 94.4,
+  "false_negatives": 7,
+  "false_alarms_removed_pct": 91.6,
+  "precision_pct": 86.2,
+  "scanner_only_precision_pct": 34.5,
+  "needs_context_pct": 0.3,
+  "by_split": {
+    "dev": {
+      "findings": 262,
+      "labelled_real": 86,
+      "labelled_false_alarm": 176,
+      "noise_reduction_pct": 61.8,
+      "recall_pct": 96.5,
+      "false_negatives": 3,
+      "false_alarms_removed_pct": 90.3,
+      "precision_pct": 83.8,
+      "scanner_only_precision_pct": 32.8,
+      "needs_context_pct": 0.4
+    },
+    "test": {
+      "findings": 103,
+      "labelled_real": 40,
+      "labelled_false_alarm": 63,
+      "noise_reduction_pct": 62.1,
+      "recall_pct": 90.0,
+      "false_negatives": 4,
+      "false_alarms_removed_pct": 95.2,
+      "precision_pct": 92.3,
+      "scanner_only_precision_pct": 38.8,
+      "needs_context_pct": 0.0
+    }
+  },
+  "triage_errors": 0,
+  "split": "all",
+  "prompt_version": "triage_v1",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "prs": 36,
+  "input_tokens": 360956,
+  "output_tokens": 19773,
+  "avg_seconds_per_finding": 2.1
+}

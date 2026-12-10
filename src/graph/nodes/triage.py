@@ -5,6 +5,7 @@ Every call is appended to eval/traces/ with prompt version, model, input, output
 """
 import json
 import os
+import threading
 import time
 from datetime import UTC, datetime
 from pathlib import Path
@@ -14,10 +15,11 @@ from openai import OpenAI
 from src.graph.nodes.scanners import SCAN_ERROR
 from src.graph.state import Finding, TriageResult, TriageVerdict
 
-PROMPT_VERSION = "triage_v1"
+PROMPT_VERSION = os.environ.get("TRIAGE_PROMPT", "triage_v1")  # file name in src/prompts/
 PROMPT = (Path(__file__).parents[2] / "prompts" / f"{PROMPT_VERSION}.md").read_text(encoding="utf-8")
-MODEL = os.environ.get("TRIAGE_MODEL", "gpt-5.5-2026-04-23")  # dated snapshot: eval runs stay comparable
+MODEL = os.environ.get("TRIAGE_MODEL", "gpt-5.4-mini-2026-03-17")  # dated snapshot: eval runs stay comparable
 TRACE_DIR = Path("eval/traces")
+_TRACE_LOCK = threading.Lock()  # eval runs triage calls in parallel
 SKIP_SCANNERS = {"ruff"}  # lint, not security: reported as-is, not triaged
 
 

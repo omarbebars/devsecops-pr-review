@@ -1,0 +1,388 @@
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "00bae5cfbeed", "label": "false_alarm", "note": "pass body is code quality", "labeller": "claude", "ts": "2026-12-10T19:00:22.319069+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "01cc4c63b9dd", "label": "real", "note": "yaml.load on uploaded file", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "195125194418", "label": "real", "note": "yaml.load on uploaded file", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "01ee8d8717b5", "label": "real", "note": "app creates users with hardcoded known passwords", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "055dca6bbb48", "label": "real", "note": "shell=True with user-controlled domain", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "0942752a8b42", "label": "real", "note": "auth JWT cookie without httponly/secure", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "0df3f0778a27", "label": "real", "note": "session cookie without flags", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "108e8eda39f7", "label": "real", "note": "csrf_exempt on state-changing view", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1471ea8e2ad2", "label": "false_alarm", "note": "is_authenticated is a property in Django", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "153942a0c36f", "label": "false_alarm", "note": "is_authenticated is a property", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "18af3f72c022", "label": "real", "note": "auth cookie secure=False samesite=None", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "19121a5d759b", "label": "false_alarm", "note": "import only", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1a0a8e308c4d", "label": "false_alarm", "note": "commented-out placeholder values", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1a0e23ec2f51", "label": "real", "note": "XML parsed with external entities enabled from request body", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1c80e8260a62", "label": "real", "note": "hardcoded user password seeded by app", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1c8416e85e3e", "label": "false_alarm", "note": "commented-out placeholder values", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1d261b159956", "label": "real", "note": "hardcoded login password", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "1d54e040084f", "label": "false_alarm", "note": "model field, not a method", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "235c220111e9", "label": "false_alarm", "note": "model field assignment", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#521", "finding_id": "236d3a6c132e", "label": "false_alarm", "note": "is_authenticated is a property", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "00f4a07a7e59", "label": "false_alarm", "note": "encoding is not security", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "0f574e17f0de", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "113fdf354ae7", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "116b5ea1ecd1", "label": "real", "note": "debug=True exposes Werkzeug debugger; 0.0.0.0 alone is normal in containers", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "a80011d707d7", "label": "false_alarm", "note": "debug=True exposes Werkzeug debugger; 0.0.0.0 alone is normal in containers", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "17739dd34e0e", "label": "real", "note": "yaml.load on uploaded file in Flask route", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "523baddcd26a", "label": "real", "note": "yaml.load on uploaded file in Flask route", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "8fbcfe3f4d81", "label": "real", "note": "yaml.load on uploaded file in Flask route", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "2c5b7e24543e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "49865d047214", "label": "false_alarm", "note": "demo script loading its own local example file", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "54a897a119a5", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "56718e941a80", "label": "false_alarm", "note": "demo script, local file", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "6224c12a773d", "label": "false_alarm", "note": "demo script, local file", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "6d2cd7d3beee", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:22.326607+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "701f3ebf80c5", "label": "false_alarm", "note": "file name comes from a fixed dict lookup, not user path", "labeller": "claude", "ts": "2026-12-10T19:00:22.327611+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "7aac5c1fa097", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "8589241feadf", "label": "real", "note": "debug=True real; 0.0.0.0 alone normal", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "9d205b80ee04", "label": "false_alarm", "note": "debug=True real; 0.0.0.0 alone normal", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "a0c8b7e45a0f", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#590", "finding_id": "bc6d3539cff1", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "1068559a7137", "label": "false_alarm", "note": "property", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "1147da3fadc2", "label": "false_alarm", "note": "test password", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "2092a9b86a5d", "label": "real", "note": "app seeds accounts with known default passwords", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "26ae206888a7", "label": "real", "note": "seeded account credential value", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "3300cc29a87c", "label": "real", "note": "seeded account credential value", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "3e909ad0f1bc", "label": "real", "note": "default account password seeded", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "be5862e145c6", "label": "real", "note": "default account password seeded", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "51611f818ac9", "label": "real", "note": "default account password seeded", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "538967e9a18d", "label": "false_alarm", "note": "model field in test", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "5688a99f69b6", "label": "real", "note": "default admin password seeded", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "69f3f7cbd0d7", "label": "real", "note": "default admin password seeded", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "64402c30ad37", "label": "real", "note": "seeded account credential value", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "6f5daca37dcd", "label": "false_alarm", "note": "test password", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "7944c6b7fb82", "label": "false_alarm", "note": "test password", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "805019d4cb04", "label": "real", "note": "seeded admin credential value", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "b761c2ad7831", "label": "real", "note": "seeded admin credential value", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "86e1d2ab4295", "label": "false_alarm", "note": "model field", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "8da1bc641a94", "label": "false_alarm", "note": "model field", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "8f8a9446c0b6", "label": "false_alarm", "note": "import only", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#546", "finding_id": "b1e29c15ce92", "label": "real", "note": "seeded account credential value", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "00c407ecb8c5", "label": "false_alarm", "note": "trivy report package UID", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "046ee2f0f93d", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "0ed8ba04199e", "label": "false_alarm", "note": "advisory text in scan report", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "17a20eb5e640", "label": "real", "note": "SQL built from user input", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "1cfc2e1b9d3d", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "206490c237bc", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "20fa311a0cc8", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "23c67ed22273", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "23e4c38081e9", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "28dcc1ad0a93", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "2ce2659ce222", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "2f5b23b355d6", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "30430e7c94ba", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "3c2aa5047fb4", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:36.144823+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "3e4dc7688700", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "4226fe48202a", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "423612c249e0", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "43f2060187ad", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "44038b912c5e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#586", "finding_id": "4559a011c037", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#569", "finding_id": "3a2d18c85ab1", "label": "false_alarm", "note": "parameterised raw query", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#569", "finding_id": "d7e43b73ba4c", "label": "unsure", "note": "depends on callers of command_out, not visible", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#569", "finding_id": "f359377d5200", "label": "unsure", "note": "depends on callers of command_out, not visible", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#569", "finding_id": "feb8fae4dfce", "label": "false_alarm", "note": "parameterised raw query", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#597", "finding_id": "2120632e76aa", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#597", "finding_id": "227a0a5c9bff", "label": "false_alarm", "note": "test password", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#597", "finding_id": "a601e8f7b94e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#597", "finding_id": "c305be798bb4", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "0e6fd0239aab", "label": "real", "note": "shell=True with branch name from request", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "1d1d1d97358b", "label": "real", "note": "shell=True with branch name from request", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "8b0acca2df93", "label": "real", "note": "shell=True with branch name from request", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "39066d392340", "label": "real", "note": "hardcoded token in deploy code", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "5b44dd9cb8d4", "label": "false_alarm", "note": "debug=True real, 0.0.0.0 alone not", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "8671ee22daee", "label": "real", "note": "debug=True real, 0.0.0.0 alone not", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "a503b053227c", "label": "false_alarm", "note": "debug=True real, 0.0.0.0 alone not", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "fa406c8eba90", "label": "real", "note": "debug=True real, 0.0.0.0 alone not", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "698324381660", "label": "false_alarm", "note": "encoding / resource leak, not security", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "e357a7541dea", "label": "false_alarm", "note": "encoding / resource leak, not security", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "c2f9b6972929", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "c9fbba2edc88", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#537", "finding_id": "db1703e39086", "label": "unsure", "note": "yaml.load on a fixed local path, exploitability unclear", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#566", "finding_id": "13911e97b2b5", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#566", "finding_id": "fe546ca1bca5", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#566", "finding_id": "195d9a8ebf06", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#566", "finding_id": "2f17ee9f7018", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#566", "finding_id": "830dcc19607b", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#566", "finding_id": "b1957c9abd8a", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#523", "finding_id": "441553a5b19c", "label": "real", "note": "pickle.loads on user input", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#523", "finding_id": "b93993ea27e6", "label": "real", "note": "pickle.loads on user input", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#523", "finding_id": "8028c35fc9f6", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#523", "finding_id": "a89516275767", "label": "real", "note": "hardcoded API key in application code", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#523", "finding_id": "e6c98bd959c2", "label": "real", "note": "hardcoded DB password", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#523", "finding_id": "fff124e07e49", "label": "real", "note": "hardcoded DB password", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#556", "finding_id": "1182dccf6741", "label": "false_alarm", "note": "list args, shell=False", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#556", "finding_id": "b5d24d248c6b", "label": "unsure", "note": "user value as dig argument, option injection depends on validation not shown", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#556", "finding_id": "b91bcf3302a9", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#532", "finding_id": "1f447e69b81a", "label": "real", "note": "hardcoded JWT secret", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#532", "finding_id": "aed756456722", "label": "real", "note": "hardcoded JWT secret", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#532", "finding_id": "248b0a815ec2", "label": "real", "note": "alg none + hardcoded secret", "labeller": "claude", "ts": "2026-12-10T19:00:50.866794+00:00"}
+{"pr": "adeyosemanputra/pygoat#532", "finding_id": "5e141b46d6f2", "label": "real", "note": "alg none + hardcoded secret", "labeller": "claude", "ts": "2026-12-10T19:00:50.867794+00:00"}
+{"pr": "adeyosemanputra/pygoat#532", "finding_id": "40469a51dd46", "label": "real", "note": "accepts alg none", "labeller": "claude", "ts": "2026-12-10T19:00:50.867794+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#79", "finding_id": "724c8fd10894", "label": "false_alarm", "note": "static template, value passed as autoescaped variable", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#79", "finding_id": "9878aa078004", "label": "false_alarm", "note": "static template, request.url passed as autoescaped variable", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "0eb748b8ca44", "label": "false_alarm", "note": "test assert / encoding", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "c78b555c3234", "label": "false_alarm", "note": "test assert / encoding", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "1729990e8c1e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "44a312634a38", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "481d17462f31", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "ee917b1abebc", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "5199014336b7", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "8d6daa952fb8", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "6ebd5d950845", "label": "false_alarm", "note": "strings inside test parametrize data", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "848c12ff570d", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "b5c65239fa2c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "a1968913c3bd", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#74", "finding_id": "da34a2d94431", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#14", "finding_id": "4068eb478aa1", "label": "false_alarm", "note": "obvious EXAMPLE dummy in a scratch test file", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#14", "finding_id": "4d27fc8a0bce", "label": "false_alarm", "note": "obvious EXAMPLE dummy in a scratch test file", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "we45/Vulnerable-Flask-App#14", "finding_id": "f873bbf08fae", "label": "real", "note": "real-looking GitHub token in app code", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "1b2b0a140aed", "label": "real", "note": "hardcoded AWS secret in production config", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "83ed86ebb427", "label": "real", "note": "hardcoded AWS secret in production config", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "1dd796bc159d", "label": "real", "note": "os.system with user table name", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "1ea9f9c1d053", "label": "false_alarm", "note": "Stripe publishable key is public by design", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "2c949300be51", "label": "real", "note": "shell=True with user value", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "33de7ad971d8", "label": "real", "note": "hardcoded OAuth client secret", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "487dd7510155", "label": "real", "note": "Stripe live secret key", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "5c4a3cba1cf1", "label": "false_alarm", "note": "alert is about raise_for_status, not security", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "5e4a74a99ed7", "label": "real", "note": "yaml.load on query string", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "94ecd20ce223", "label": "real", "note": "yaml.load on query string", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "5fcc502da508", "label": "real", "note": "pickle.loads on user input", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "9bd7fb905fc8", "label": "real", "note": "pickle.loads on user input", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "666cc322de96", "label": "real", "note": "hardcoded JWT secret", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "a3fb3a1e5400", "label": "real", "note": "hardcoded JWT secret", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "6ce0a625ca7f", "label": "real", "note": "hardcoded encryption key", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "7ced3aa5a4fd", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "87298ad41a5a", "label": "false_alarm", "note": "alert is about encoding, not the traversal", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "8e0eefb3e813", "label": "real", "note": "private key in source", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "98ee972a795c", "label": "real", "note": "backdoor admin password", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#66", "finding_id": "b6436be0dcdc", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "05a2df900cdd", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "0a0f8aa75151", "label": "false_alarm", "note": "test password", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "491eb2cf9f5d", "label": "false_alarm", "note": "test password", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "114fa6e35041", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "2f8e8ab9cbc6", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "34cfc667e997", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "57e6020856c8", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "6228011fa3e9", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.025591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "661d08c990ec", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "665f559b28ed", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "99e735512bd1", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#67", "finding_id": "c603d668554c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "014f1d3bde58", "label": "real", "note": "command output (attacker influenced) rendered as raw HTML", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "52b424abefc9", "label": "real", "note": "command output (attacker influenced) rendered as raw HTML", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "ba619b40ca41", "label": "real", "note": "command output (attacker influenced) rendered as raw HTML", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "110cd5e8541f", "label": "real", "note": "reflected XSS", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "7cf528ff4829", "label": "real", "note": "reflected XSS", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "f154a54898f9", "label": "real", "note": "reflected XSS", "labeller": "claude", "ts": "2026-12-10T19:01:07.026591+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "1e9d56f58e64", "label": "real", "note": "SQL built from form input", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "5f49a09c86cb", "label": "real", "note": "SQL built from form input", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "20d8557a566d", "label": "real", "note": "Flask debug=True", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "d27dbb924682", "label": "real", "note": "Flask debug=True", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "283b155ba691", "label": "real", "note": "os.popen with request arg", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "4c84667275b8", "label": "real", "note": "os.popen with request arg", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "6776a08c4bf9", "label": "real", "note": "os.popen with request arg", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "31421ed12523", "label": "real", "note": "SQL f-string with form input", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "bb1425b2edbf", "label": "real", "note": "SQL f-string with form input", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "f1e7bd92bb3a", "label": "real", "note": "SQL f-string with form input", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "b6f2e6d2d16f", "label": "real", "note": "taint source for SQL injection", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#40", "finding_id": "ed8eeafaf075", "label": "real", "note": "taint source for SQL injection", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "0f4bad4e59a5", "label": "unsure", "note": "value comes from input() on the server console, not a remote user", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "93f057e83c3e", "label": "unsure", "note": "value comes from input() on the server console, not a remote user", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "cd65c68514fe", "label": "unsure", "note": "value comes from input() on the server console, not a remote user", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "1e5595ebedd8", "label": "real", "note": "SQL formatted with function argument", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "5865401e660b", "label": "real", "note": "SQL formatted with function argument", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "bfaf08aebbd2", "label": "real", "note": "SQL formatted with function argument", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "2b1c0d9ecd65", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "2cf5fae19cce", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "32bf0c1b82b8", "label": "unsure", "note": "input() on server console", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "4416c814e1ed", "label": "unsure", "note": "input() on server console", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "d823cc5029e7", "label": "unsure", "note": "input() on server console", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "437136a7d718", "label": "unsure", "note": "origin of domain not visible", "labeller": "claude", "ts": "2026-12-10T19:01:25.019898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "61b113858d04", "label": "unsure", "note": "origin of domain not visible", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "e88c896dff09", "label": "unsure", "note": "origin of domain not visible", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "anxolerd/dvpwa#14", "finding_id": "ded8da8a268e", "label": "false_alarm", "note": "eval of a constant", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "anxolerd/dvpwa#10", "finding_id": "6368937b5c8f", "label": "real", "note": "MD5 as password hash", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "anxolerd/dvpwa#10", "finding_id": "7b24bbfe6739", "label": "real", "note": "MD5 as password hash", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "anxolerd/dvpwa#10", "finding_id": "7f4389766ab6", "label": "real", "note": "MD5 as password hash", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "0130272b41d8", "label": "real", "note": "shell=True with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "07ef1d63dcb4", "label": "real", "note": "shell=True with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "04ef68d6cf4c", "label": "false_alarm", "note": "syntax complaint", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "0b24f6f4d381", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "0ded58acf181", "label": "unsure", "note": "MD5 of a value that is only printed", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "0f22d0641886", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "3016af7df6a1", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "107b6a84003e", "label": "real", "note": "SQL concatenation with user id", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "1248a30e99f7", "label": "false_alarm", "note": "obvious fake test key", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "15c2e656afef", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "191be9b655b9", "label": "real", "note": "hardcoded Flask SECRET_KEY", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "1cf001665b3f", "label": "real", "note": "hardcoded DB password in app module", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "1e3afbf429c3", "label": "real", "note": "hardcoded JWT secret", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "20c91c27ca2c", "label": "false_alarm", "note": "obvious test dummy value", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "24b12d2ab742", "label": "real", "note": "shell=True with request arg", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "3407dc14f8a6", "label": "real", "note": "shell=True with request arg", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "260218e8edf3", "label": "unsure", "note": "MD5 of a value that is only printed", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "383260737f95", "label": "unsure", "note": "MD5 of a value that is only printed", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "27f14eac2093", "label": "false_alarm", "note": "obvious test dummy value", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#36", "finding_id": "37f506691166", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "04ef68d6cf4c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "0ded58acf181", "label": "unsure", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "0f22d0641886", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "3016af7df6a1", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "1248a30e99f7", "label": "false_alarm", "note": "obvious fake test key", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "15c2e656afef", "label": "real", "note": "os.system with user input", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "1cf001665b3f", "label": "real", "note": "hardcoded DB password in app module", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "20c91c27ca2c", "label": "false_alarm", "note": "obvious test dummy value", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "260218e8edf3", "label": "unsure", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "383260737f95", "label": "unsure", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "27f14eac2093", "label": "false_alarm", "note": "obvious test dummy value", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "3b11d5aab83d", "label": "false_alarm", "note": "obvious test dummy value", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "39298388a194", "label": "unsure", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:25.020898+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "3a2dde0188f7", "label": "false_alarm", "note": "obvious fake key in test-named file", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "3be367e57cdd", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "49b5595ae9f9", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "4adc775d8a7d", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "4c0153e831a8", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "4fd6e9f00387", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#33", "finding_id": "56a337a74a68", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "05c595667710", "label": "false_alarm", "note": "fixed argument list", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "167aa30e2124", "label": "false_alarm", "note": "list args, PATH lookup is not a real risk here", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "29c025007614", "label": "false_alarm", "note": "list args, no shell", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "4c76cc202bb9", "label": "false_alarm", "note": "list args, no shell", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "3b0d4a9e223c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "3d215f27e0a0", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "5abd79346c53", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "6342c3f2c3a7", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "a4407b6e878f", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "63c433189ab5", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "65f579feb7fb", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "76a5d6794d40", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "78341ad4232e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "afca44b73797", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "89afd6de4e77", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "9807b9876778", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "9b1f9dfc35d2", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "9bfb5d802254", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "affb72055586", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#31", "finding_id": "a15e43d9e59c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "215682216f22", "label": "real", "note": "request arg run with shell=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "31a5562e0afe", "label": "real", "note": "request arg run with shell=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.728246+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "9f69365bdd1a", "label": "real", "note": "request arg run with shell=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "a97517869e32", "label": "real", "note": "request arg run with shell=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "f8742628c1ec", "label": "real", "note": "request arg run with shell=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "22c8a35afcf7", "label": "real", "note": "uploads /etc/passwd to external host; partial path alert is minor", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "484345b3c310", "label": "false_alarm", "note": "uploads /etc/passwd to external host; partial path alert is minor", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "28d98b646948", "label": "real", "note": "eval of input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "91f0ae52988b", "label": "real", "note": "eval of input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "34dd13a55b98", "label": "real", "note": "pickle.loads of input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "db461575eca7", "label": "real", "note": "pickle.loads of input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "4602a6dc5fab", "label": "real", "note": "shell command exfiltrating /etc/passwd", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "80040dbbed19", "label": "false_alarm", "note": "shell command exfiltrating /etc/passwd", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "4ebb11497929", "label": "false_alarm", "note": "list args without shell, glob not expanded", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "c82bc2874953", "label": "false_alarm", "note": "list args without shell, glob not expanded", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "ed71c30f13ee", "label": "false_alarm", "note": "list args without shell, glob not expanded", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "bf749e43dc61", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "e8bb08b0dd31", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#32", "finding_id": "f57bf97cde0c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "13bafc566ddf", "label": "real", "note": "SQL f-string with form input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "c35ec1293360", "label": "real", "note": "SQL f-string with form input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "e6e503a0edca", "label": "real", "note": "SQL f-string with form input", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "418fcfd9d874", "label": "real", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "ae6f41887d6d", "label": "real", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "7061c0a04cd3", "label": "real", "note": "Flask debug=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "dfe9c48dd8a2", "label": "real", "note": "Flask debug=True", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "981fb8228d11", "label": "real", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "9c9efc12301b", "label": "real", "note": "SSTI via f-string template", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "c3a0ea42637e", "label": "real", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#30", "finding_id": "d1850e3da7d9", "label": "real", "note": "SSTI via f-string template", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "0ea80e7f716c", "label": "false_alarm", "note": "values come from a static seed list", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "747c5556e432", "label": "false_alarm", "note": "values come from a static seed list", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "fe07bef0d4b5", "label": "false_alarm", "note": "values come from a static seed list", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "6a1d72ae780c", "label": "unsure", "note": "input() on server console", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "80c974255604", "label": "unsure", "note": "input() on server console", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "9f2bd73cde84", "label": "unsure", "note": "input() on server console", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "8ed2106ce3f4", "label": "real", "note": "SQL formatted with function argument", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "b32e658bb6ac", "label": "real", "note": "SQL formatted with function argument", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "fportantier/vulpy#27", "finding_id": "dd4fab296eed", "label": "real", "note": "SQL formatted with function argument", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "06031cde130c", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "06614c26f674", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "08e7d005f464", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:01:40.729272+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "0a6dab401101", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "0af99f3613d5", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "1b078c4a4f12", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "2591ac26bfdd", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "2b1732df316f", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "3f791f637636", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "4687352eb99d", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "4ca18e8ef697", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "4fdd0b67c3b5", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "51ec91b69d76", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "60c2ef54844c", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "6237f12e62e3", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "63f36ed6af50", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "7a4539094b91", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "7cc73539e992", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "7ff9951c7648", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3754", "finding_id": "95a562b17cf6", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3743", "finding_id": "1643ed9cfef7", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3743", "finding_id": "20b053404a70", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "pre-commit/pre-commit#3743", "finding_id": "f2685cb57d2a", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "0332f1ea3402", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "0512e029444f", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "16b451d9db17", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "3ab7be865600", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "3c81ec45e619", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "47f0251c3530", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "4b05e931d525", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "4cfa6638edd9", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "763f151bf1e3", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "7927e6d2d743", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "9ac42327f314", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "9b4455d512f4", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "a5d8b17de735", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "b5c68f3f8790", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "c08c8c224e19", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "db90794d00c8", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "e851eb846e23", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10842", "finding_id": "f70deed17e07", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10826", "finding_id": "01f93ae3d3ef", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10826", "finding_id": "12f301dc9469", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10826", "finding_id": "1816e1fce7f5", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.404705+00:00"}
+{"pr": "certbot/certbot#10826", "finding_id": "617d5b5bbbc2", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10826", "finding_id": "746a4773df4b", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "42f240c0e07a", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "4bfcbf94826d", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "709522500ea5", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "88ac8c6358d9", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "afc7bda7b33e", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "b3eca020574c", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "baf53727f568", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "bdbdb83fede7", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "c1c05b2e627f", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "c346b0afb38f", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "dfbf9bb16ee8", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "f21411161984", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "certbot/certbot#10820", "finding_id": "fd2331f8b7f8", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "mitmproxy/mitmproxy#8616", "finding_id": "5797ef49562a", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6089", "finding_id": "251d9023189e", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6101", "finding_id": "8f843cd2a04d", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6101", "finding_id": "935ba68c54e9", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6101", "finding_id": "f8fe3f98985b", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6101", "finding_id": "f969b5712ac8", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6101", "finding_id": "ff53898dab7b", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "encode/httpx#3911", "finding_id": "68623c60970a", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "encode/httpx#3911", "finding_id": "73a2dd79e289", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "encode/httpx#3911", "finding_id": "9585e8257e1f", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "encode/httpx#3911", "finding_id": "b0202d83aaa1", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "encode/httpx#3911", "finding_id": "c198a0609827", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "httpie/cli#1943", "finding_id": "7fb7465a1bf9", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "httpie/cli#1943", "finding_id": "b6f0a5d7e3ad", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "httpie/cli#1943", "finding_id": "f42fbf1a2de1", "label": "false_alarm", "note": "test assert / encoding / test password", "labeller": "claude", "ts": "2026-12-10T19:01:52.405706+00:00"}
+{"pr": "pallets/flask#6089", "finding_id": "b2f390b23e34", "label": "false_alarm", "note": "route registered by decorator, not unused", "labeller": "claude", "ts": "2026-12-10T19:02:00.172397+00:00"}
+{"pr": "encode/httpx#3670", "finding_id": "5c5884484f2b", "label": "false_alarm", "note": "stream closed later by the stream object; resource handling, not security", "labeller": "claude", "ts": "2026-12-10T19:02:00.172397+00:00"}
+{"pr": "encode/httpx#3670", "finding_id": "67a1b9de097e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:02:00.172397+00:00"}
+{"pr": "encode/httpx#3670", "finding_id": "aa4bea60cbeb", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:02:00.173399+00:00"}
+{"pr": "encode/httpx#3670", "finding_id": "d029b37b249e", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:02:00.173399+00:00"}
+{"pr": "httpie/cli#1943", "finding_id": "c08ab518a317", "label": "false_alarm", "note": "test fixture URLs", "labeller": "claude", "ts": "2026-12-10T19:02:00.173399+00:00"}
+{"pr": "httpie/cli#1943", "finding_id": "cf3112eef18a", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:02:00.173399+00:00"}
+{"pr": "httpie/cli#1943", "finding_id": "f6ed726508e5", "label": "false_alarm", "note": "", "labeller": "claude", "ts": "2026-12-10T19:02:00.173399+00:00"}

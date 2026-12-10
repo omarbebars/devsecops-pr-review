@@ -1,0 +1,37 @@
+{"pr": "adeyosemanputra/pygoat#521", "head_sha": "b3830eef3d1e77bb2b262525c713294d661a40e9", "title": "Refactor authentication using Django login_required and secure endpoints", "split": "dev", "findings": 20, "before_cap": 137}
+{"pr": "adeyosemanputra/pygoat#590", "head_sha": "d6f680e66764956bd4683ababa89561ea5a7f1b5", "title": "Arthur Aipov yaml", "split": "dev", "findings": 20, "before_cap": 27}
+{"pr": "adeyosemanputra/pygoat#546", "head_sha": "07d3ce763e9a0e626af3cc9f2b230791241a26bd", "title": "Clean up login and home page, hide sidebar before login, and add tests", "split": "test", "findings": 20, "before_cap": 25}
+{"pr": "adeyosemanputra/pygoat#586", "head_sha": "da8978fd392759d4075c230821faa099e21c5a1e", "title": "Fix/security remediation", "split": "dev", "findings": 20, "before_cap": 44}
+{"pr": "adeyosemanputra/pygoat#569", "head_sha": "ec372a6c97a577bd9fea1300e772228de3c9f0c9", "title": "Tp2 cicd", "split": "test", "findings": 4, "before_cap": 4}
+{"pr": "adeyosemanputra/pygoat#597", "head_sha": "dbec6997e271660c6ace9617ef322e1109386b75", "title": "fix: rebuild lab images when their files change", "split": "test", "findings": 4, "before_cap": 4}
+{"pr": "adeyosemanputra/pygoat#537", "head_sha": "f39963ccf732fc882c1382d00f4ed94a419be53e", "title": "Breachsim/security test pr", "split": "dev", "findings": 13, "before_cap": 13}
+{"pr": "adeyosemanputra/pygoat#566", "head_sha": "60ac304275bc295236cf90456fcba9ffe8cd6d73", "title": "feat: add path traversal training lab", "split": "test", "findings": 6, "before_cap": 6}
+{"pr": "adeyosemanputra/pygoat#523", "head_sha": "5510744b73ca3e546297687976f676b980e695d2", "title": "Feature 1", "split": "test", "findings": 6, "before_cap": 6}
+{"pr": "adeyosemanputra/pygoat#556", "head_sha": "ecf8743e73e9cddc0abbf232ab81591898b1cc5a", "title": "Fix/command injection", "split": "dev", "findings": 3, "before_cap": 3}
+{"pr": "adeyosemanputra/pygoat#532", "head_sha": "2cc0a15e188e29e7c4159f9d05049ccfd533529f", "title": "kevin / test", "split": "test", "findings": 5, "before_cap": 5}
+{"pr": "adeyosemanputra/pygoat#486", "head_sha": "25abe5780357c21b9e32d30573192a4685de7382", "title": "Fix security issue: Replace hardcoded Flask secret_key with environment variable", "split": "test", "findings": 0, "before_cap": 0}
+{"pr": "we45/Vulnerable-Flask-App#79", "head_sha": "27b3a619b34be08fb582494484b8e110e8a77fbe", "title": "Security fixes: 2 code issue(s), 0 dependency issue(s)", "split": "dev", "findings": 2, "before_cap": 2}
+{"pr": "we45/Vulnerable-Flask-App#74", "head_sha": "43d5745ecb7c23af95d38fe9099edd23cbe97719", "title": "[SecureScope] Fix 14 security issues across 4 files", "split": "dev", "findings": 13, "before_cap": 13}
+{"pr": "we45/Vulnerable-Flask-App#14", "head_sha": "14916b2ceff4ecd772b7bfa8acd82796097aea75", "title": "Gitleaks test", "split": "dev", "findings": 3, "before_cap": 3}
+{"pr": "anxolerd/dvpwa#66", "head_sha": "65252125aae2257ce81888b88d1e2cc242f7526c", "title": "Test2 ", "split": "dev", "findings": 20, "before_cap": 31}
+{"pr": "anxolerd/dvpwa#67", "head_sha": "500794421af7bdeaaeef757cd5bc4cbd8878fcfd", "title": "LLM guided security remediation", "split": "dev", "findings": 12, "before_cap": 12}
+{"pr": "anxolerd/dvpwa#40", "head_sha": "bf2a7c3bf781351f6d403dedabda062fff1e3fe4", "title": "webhook testing", "split": "dev", "findings": 18, "before_cap": 18}
+{"pr": "anxolerd/dvpwa#14", "head_sha": "22b18f9d3dbde6c0bb8ef9958443cfbab24cb16e", "title": "Demo 001", "split": "test", "findings": 15, "before_cap": 15}
+{"pr": "anxolerd/dvpwa#10", "head_sha": "c5fc7416fff007a75926d18b8e6c7f250ad3b474", "title": "Develop", "split": "test", "findings": 3, "before_cap": 3}
+{"pr": "fportantier/vulpy#36", "head_sha": "46dfa4e0bc5f8c702d0d188c67ba7a549998fc88", "title": "Test code review assistant 1765253816", "split": "test", "findings": 20, "before_cap": 93}
+{"pr": "fportantier/vulpy#33", "head_sha": "fdd23cadb784defb361a2645a7132ce17785375f", "title": "Ghostnami patch 11", "split": "dev", "findings": 20, "before_cap": 47}
+{"pr": "fportantier/vulpy#31", "head_sha": "1eea479e7e453c6f13770b6e0dd9681527ee1e43", "title": "feat: Agent changes", "split": "dev", "findings": 20, "before_cap": 31}
+{"pr": "fportantier/vulpy#32", "head_sha": "00f7dfee70cccc8134187e033011657bd276e6ad", "title": "Add more bad code", "split": "dev", "findings": 19, "before_cap": 19}
+{"pr": "fportantier/vulpy#30", "head_sha": "e53697c25ca2b920553f707cadd61fcdfeb15ce5", "title": "Made changes", "split": "dev", "findings": 11, "before_cap": 11}
+{"pr": "fportantier/vulpy#27", "head_sha": "c027a99889f3c3f922d6f0c63c0b8393c873e743", "title": "Update db.py", "split": "dev", "findings": 9, "before_cap": 9}
+{"pr": "pre-commit/pre-commit#3754", "head_sha": "6a2a52e692cf3cb28ad25eab1f6cc3ca1fb8b821", "title": "add `--keep` to `pre-commit gc`", "split": "test", "findings": 20, "before_cap": 33}
+{"pr": "pre-commit/pre-commit#3743", "head_sha": "30566198cb2d05201625f92b660a34c38ffe2dc7", "title": "fix `language: node` for hooks with build scripts and npm 11.x", "split": "dev", "findings": 3, "before_cap": 3}
+{"pr": "certbot/certbot#10842", "head_sha": "d1713cd8cb1c87b1096ca46a1485308e68c3cedf", "title": "Use 384-bit ECDSA by default", "split": "dev", "findings": 18, "before_cap": 18}
+{"pr": "certbot/certbot#10826", "head_sha": "282fab1ab0aa3e5e9dc82a9a47067620aa8edf0e", "title": "Persist selected ARI renewal time across runs", "split": "dev", "findings": 5, "before_cap": 5}
+{"pr": "certbot/certbot#10820", "head_sha": "667d5dcc46a74c7c6e029a91dca2373607ce1125", "title": "Create webroot challenge directories without following symlinks", "split": "dev", "findings": 13, "before_cap": 13}
+{"pr": "mitmproxy/mitmproxy#8616", "head_sha": "c3af9814e72b0e73764629a42059fe2e66a66aff", "title": "mitmweb: keep WebSocket open on invalid filter expressions", "split": "test", "findings": 1, "before_cap": 1}
+{"pr": "pallets/flask#6089", "head_sha": "17cadf7e1d683a91e35d4d3c92b45cd848563c4f", "title": "AI junk", "split": "test", "findings": 2, "before_cap": 2}
+{"pr": "pallets/flask#6101", "head_sha": "ce2c53a2e6d39e3de2f0e9e2ba424535f91c7197", "title": "Fixed monkeypatch and werkzeug deprecation", "split": "test", "findings": 5, "before_cap": 5}
+{"pr": "encode/httpx#3911", "head_sha": "f4109b27f41d9e8954a61cf7e2a09198e5ed9d6b", "title": "Scope cached `DigestAuth` challenge to the origin that issued it", "split": "dev", "findings": 5, "before_cap": 5}
+{"pr": "encode/httpx#3670", "head_sha": "6ee7a36f3462107f618712c6ba198662b3b2c168", "title": "Update FileStream API", "split": "dev", "findings": 4, "before_cap": 4}
+{"pr": "httpie/cli#1943", "head_sha": "a5f4f47021d15592deb3d78142c0a241228f6433", "title": "Percent-decode userinfo in URL credentials (#1623)", "split": "test", "findings": 6, "before_cap": 6}

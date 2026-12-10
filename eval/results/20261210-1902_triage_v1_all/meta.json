@@ -1,0 +1,10 @@
+{
+  "triage_errors": 0,
+  "split": "all",
+  "prompt_version": "triage_v1",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "prs": 36,
+  "input_tokens": 360956,
+  "output_tokens": 19773,
+  "avg_seconds_per_finding": 2.1
+}
