@@ -63,6 +63,17 @@ def test_secrets_merged_to_one_finding_per_line(repo):
     assert [(x.file, x.line, x.severity) for x in found] == [("app/db.py", 3, "high")]
 
 
+@pytest.mark.parametrize("scanner", ["detect-secrets", "bandit"])
+def test_filename_cannot_switch_scanner_off(repo, scanner):
+    """A PR can add files with any name. Names that look like options must stay file names."""
+    evil = {"detect-secrets": "--exclude-lines=[a-z]", "bandit": "--skip=B602,B608.py"}[scanner]
+    (repo / evil).write_text("")
+    normal = run_scanner(scanner, repo, ["app/db.py"])
+    attacked = run_scanner(scanner, repo, ["app/db.py", evil])
+    assert normal
+    assert {(x.rule_id, x.line) for x in normal} <= {(x.rule_id, x.line) for x in attacked}
+
+
 def test_parse_secrets_merges_detectors(tmp_path):
     data = {"results": {"a.py": [{"type": "AWS Access Key", "line_number": 2},
                                  {"type": "Secret Keyword", "line_number": 2},

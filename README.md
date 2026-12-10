@@ -115,6 +115,8 @@ That's all. The next pull request in that repository gets a security review comm
 
 Optional settings: `model` picks a different OpenAI model, and `post-comment: false` keeps the review in the Actions summary without commenting on the pull request.
 
+`@v1` always points to the latest 1.x release, so fixes arrive automatically. The catch is that you're trusting whoever controls this repository: a tag can be moved. If you'd rather review every update yourself, pin the exact commit of a release instead, for example `uses: omarbebars/devsecops-pr-review@<full-commit-sha>  # v1.1`. GitHub's Dependabot can keep such pins up to date for you.
+
 Pull requests opened from forks of your repository won't get a review. GitHub doesn't give secrets to workflows triggered by forks, on purpose.
 
 ## Words used on this page
@@ -134,6 +136,12 @@ Pull requests opened from forks of your repository won't get a review. GitHub do
 ### Stack
 
 Python 3.12, Pydantic for every data shape, the OpenAI API (structured outputs) for triage, and four scanners: [ruff](https://docs.astral.sh/ruff/) (lint), [bandit](https://bandit.readthedocs.io/) and [semgrep](https://semgrep.dev/) (security), and [detect-secrets](https://github.com/Yelp/detect-secrets) (leaked keys). The first three run on Python files; detect-secrets runs on every changed file. Docker Compose with Postgres is set up for the approval step, which needs to persist a paused review across restarts.
+
+`requirements.txt` lists the direct dependencies for local development. `requirements.lock` pins every package, including indirect ones, with SHA-256 hashes, and is what the GitHub Action and the Docker image install. After changing `requirements.txt`, regenerate it with:
+
+```sh
+uv pip compile requirements.txt --generate-hashes --python-version 3.12 --python-platform x86_64-manylinux_2_28 -o requirements.lock
+```
 
 ### Setup
 
@@ -201,7 +209,7 @@ docker compose run --rm app python -m src.cli owner/repo 12 --triage
 
 **Only changed lines count.** Scanners need whole files, so each changed file is fetched at the PR's head commit and scanned in full, then findings are filtered to the lines the PR added. Known limit: a finding is matched on its start line, so a multi-line statement that starts on an unchanged line is dropped.
 
-**PR content is untrusted.** Files are written to a temp dir and only read, never executed; paths that escape the dir are rejected. In the AI call, code goes in the user message inside `<untrusted_code>` tags, never in the instructions, and the response is a Pydantic model with a `Literal` verdict.
+**PR content is untrusted.** Files are written to a temp dir and only read, never executed; paths that escape the dir are rejected. File names are passed to scanners as `./name`, because a PR can add a file called something like `--exclude-lines=[a-z]`, which a scanner would otherwise read as an option and quietly stop reporting secrets. A test plants exactly such files. In the AI call, code goes in the user message inside `<untrusted_code>` tags, never in the instructions, and the response is a Pydantic model with a `Literal` verdict.
 
 **Triage is one finding per call.** Batching would be cheaper, but then an eval error can't be traced back to a single decision. Every call is appended to `eval/traces/` with prompt version, model, input, output, tokens and latency. The prompt lives in `src/prompts/triage_v1.md` and the model is a pinned snapshot (`TRIAGE_MODEL`), so a score always maps to an exact prompt and model.
 

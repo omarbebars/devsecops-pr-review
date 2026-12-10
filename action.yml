@@ -28,10 +28,12 @@ runs:
         python-version: "3.12"
 
     # ponytail: no pip cache (about a minute per run); add one if runs get frequent
+    # Every package, including indirect ones, is pinned with SHA-256 hashes.
+    # A tampered release on PyPI fails the install instead of running with your secrets.
     - name: Install scanners
       shell: bash
       run: |
-        pip install --quiet -r "$GITHUB_ACTION_PATH/requirements.txt"
+        pip install --quiet --require-hashes --no-deps -r "$GITHUB_ACTION_PATH/requirements.lock"
         python "$GITHUB_ACTION_PATH/scripts/fetch_semgrep_rules.py" "$RUNNER_TEMP/semgrep-rules"
 
     # PR code is fetched through the API and only read by the scanners. It is never checked out or run.
@@ -59,5 +61,14 @@ runs:
       env:
         GH_TOKEN: ${{ inputs.github-token }}
         PR_NUMBER: ${{ github.event.pull_request.number }}
-      # Updates the bot's previous comment on each new push instead of adding another one.
-      run: gh pr comment "$PR_NUMBER" -R "$GITHUB_REPOSITORY" --edit-last --create-if-none --body-file "$RUNNER_TEMP/review.md"
+      # Updates our own earlier comment (found by its hidden marker) instead of adding a new one
+      # each push. Comments from people or other bots are never touched.
+      run: |
+        id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" --paginate \
+          --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- devsecops-pr-review -->"))) | .id' \
+          | head -n 1)
+        if [ -n "$id" ]; then
+          gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$RUNNER_TEMP/review.md" > /dev/null
+        else
+          gh pr comment "$PR_NUMBER" -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/review.md"
+        fi

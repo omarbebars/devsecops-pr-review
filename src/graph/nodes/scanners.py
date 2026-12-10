@@ -110,9 +110,12 @@ def run_scanner(name: str, root: Path, files: list[str]) -> list[Finding]:
     if not files:
         return []
     argv, ok_codes, parse = SCANNERS[name]
+    # "./" prefix: a PR file named e.g. "--exclude-lines=[a-z]" must stay a file name,
+    # never become a scanner option that switches the scan off (argument injection).
+    paths = [f"./{f}" for f in files]
     # ponytail: one argv for all files; batch if Windows' 32k command-line limit is hit
     proc = subprocess.run(
-        [_bin(argv[0]), *argv[1:], *files], check=False, cwd=root, capture_output=True,
+        [_bin(argv[0]), *argv[1:], *paths], check=False, cwd=root, capture_output=True,
         text=True, encoding="utf-8", timeout=TIMEOUT,
     )
     if proc.returncode not in ok_codes:
