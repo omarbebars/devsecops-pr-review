@@ -1,0 +1,63 @@
+name: DevSecOps PR Review
+description: >-
+  Runs ruff, bandit, semgrep and detect-secrets on the lines a pull request adds,
+  uses an LLM to separate real problems from false alarms, and comments the result.
+branding:
+  icon: shield
+  color: red
+
+inputs:
+  openai-api-key:
+    description: OpenAI API key used to triage findings. Store it as a repository secret.
+    required: true
+  github-token:
+    description: Token used to read the pull request and post the comment.
+    default: ${{ github.token }}
+  model:
+    description: OpenAI model used for triage.
+    default: gpt-5.4-mini-2026-03-17
+  post-comment:
+    description: Post (or update) a comment on the pull request. If false, the review only goes to the job summary.
+    default: "true"
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+      with:
+        python-version: "3.12"
+
+    # ponytail: no pip cache (about a minute per run); add one if runs get frequent
+    - name: Install scanners
+      shell: bash
+      run: |
+        pip install --quiet -r "$GITHUB_ACTION_PATH/requirements.txt"
+        python "$GITHUB_ACTION_PATH/scripts/fetch_semgrep_rules.py" "$RUNNER_TEMP/semgrep-rules"
+
+    # PR code is fetched through the API and only read by the scanners. It is never checked out or run.
+    - name: Scan and triage
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      env:
+        GITHUB_TOKEN: ${{ inputs.github-token }}
+        OPENAI_API_KEY: ${{ inputs.openai-api-key }}
+        TRIAGE_MODEL: ${{ inputs.model }}
+        SEMGREP_RULES: ${{ runner.temp }}/semgrep-rules/python
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        if [ -z "$PR_NUMBER" ]; then
+          echo "::error::DevSecOps PR Review only runs on pull_request events."
+          exit 1
+        fi
+        python -m src.cli "$GITHUB_REPOSITORY" "$PR_NUMBER" --triage > "$RUNNER_TEMP/findings.json"
+        python -m src.report "$RUNNER_TEMP/findings.json" > "$RUNNER_TEMP/review.md"
+        cat "$RUNNER_TEMP/review.md" >> "$GITHUB_STEP_SUMMARY"
+
+    - name: Comment on the pull request
+      if: inputs.post-comment == 'true'
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      # Updates the bot's previous comment on each new push instead of adding another one.
+      run: gh pr comment "$PR_NUMBER" -R "$GITHUB_REPOSITORY" --edit-last --create-if-none --body-file "$RUNNER_TEMP/review.md"

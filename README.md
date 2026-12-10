@@ -82,8 +82,40 @@ If the AI breaks or refuses to answer, the warning is shown to a human instead o
 | AI that sorts real problems from false alarms | Done (first version) |
 | Measure how accurate the AI is | Done, see [Results](#results) |
 | Improve the AI's instructions and measure again | Next |
-| Run automatically whenever a pull request is opened | Planned |
-| Human approval before anything is posted | Planned |
+| Run automatically on pull requests (GitHub Action) | Done, see [Use it on your own repositories](#use-it-on-your-own-repositories) |
+| Webhook server covering all repos, with approval before posting | Planned |
+
+## Use it on your own repositories
+
+The tool can run automatically on every pull request as a GitHub Action. It posts one comment with the problems worth looking at, and keeps updating that same comment when new commits are pushed. It never approves, blocks or merges anything.
+
+To switch it on for a repository:
+
+1. In that repository on GitHub, go to **Settings → Secrets and variables → Actions → New repository secret**. Name it `OPENAI_API_KEY` and paste your OpenAI key.
+2. Add a file called `.github/workflows/security-review.yml` with this content:
+
+```yaml
+name: Security review
+on: pull_request
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: omarbebars/devsecops-pr-review@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+```
+
+That's all. The next pull request in that repository gets a security review comment, usually within two or three minutes. Each review costs a fraction of a cent in OpenAI usage. The same text also appears in the run's summary page under the Actions tab.
+
+Optional settings: `model` picks a different OpenAI model, and `post-comment: false` keeps the review in the Actions summary without commenting on the pull request.
+
+Pull requests opened from forks of your repository won't get a review. GitHub doesn't give secrets to workflows triggered by forks, on purpose.
 
 ## Words used on this page
 
